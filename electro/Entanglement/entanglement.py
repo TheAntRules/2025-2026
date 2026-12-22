@@ -55,7 +55,7 @@ def plot_entropy_heatmap(M, title, save=""):
 def plot_heatmap(psi):
     rho = ket2dm(psi)
     M = entropy_map_2body(rho, 4)
-    plot_entropy_heatmap(M, "sigma sigma boyyy")
+    plot_entropy_heatmap(M, "heatmap plot")
 
 
 def avg_entropy_for_k(rho, N, k):
